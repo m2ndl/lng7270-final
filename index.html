@@ -295,6 +295,26 @@ details.more{margin-top:14px; border-top:0; padding-top:0;}
 .issue ul.pts li{margin:8px 0; line-height:1.6;}
 .issue ul.pts li::marker,ol.steps2 li::marker{color:var(--muted);}
 
+/* findings tab: each kind of result keeps its name and one colour */
+.k-hours{--kc:var(--c-author);} .k-pass{--kc:var(--c-ctx);} .k-gain{--kc:var(--c-rep);} .k-est{--kc:var(--warn);}
+.kind{border-left:5px solid var(--kc); background:color-mix(in srgb,var(--kc) 10%,var(--panel)); border-radius:0 12px 12px 0; padding:14px 18px; margin:0 0 16px;}
+.kh,.fh{display:flex; align-items:center; gap:12px; flex-wrap:wrap;}
+.kind h3,.find h3{font:600 18px/1.35 var(--ui); margin:0; flex:1 1 220px;}
+.kind h3{color:var(--kc);}
+.kn,.fn{flex:none; width:30px; height:30px; border-radius:50%; display:grid; place-items:center; font:700 15px var(--ui); color:var(--bg); background:var(--kc);}
+.fn{background:var(--k);}
+.cnt{flex:none; font:600 13.5px var(--ui); padding:3px 10px; border-radius:999px; color:var(--kc,var(--k)); border:1px solid currentColor; white-space:nowrap;}
+.kind p{margin:8px 0 0; line-height:1.6;}
+.kind p.fx{display:flex; flex-wrap:wrap; gap:8px;}
+.kind p.fx span{background:var(--panel); border:1px solid color-mix(in srgb,var(--kc) 35%,var(--rule)); border-radius:8px; padding:4px 10px; font-size:15px;}
+.kind p.fx b{color:var(--kc); margin-right:6px; font-size:13.5px; text-transform:uppercase; letter-spacing:.04em;}
+.kind p.eg b{color:var(--kc); margin-right:6px;}
+.find{background:var(--panel); border:1px solid var(--rule); border-top:4px solid var(--k); border-radius:12px; padding:16px 18px; margin:0 0 18px;}
+ul.ev{list-style:none; margin:12px 0 0; padding:0;}
+ul.ev li{display:grid; grid-template-columns:190px minmax(0,1fr); gap:12px; align-items:start; border-left:4px solid var(--kc); background:color-mix(in srgb,var(--kc) 10%,var(--panel)); border-radius:0 10px 10px 0; padding:8px 12px; margin:8px 0 0; line-height:1.55;}
+ul.ev li b{color:var(--kc); font-weight:600;}
+@media (max-width:640px){ul.ev li{grid-template-columns:1fr; gap:2px;}}
+
 /* page references: one quiet weight, never split across lines */
 .pg{font:400 13.5px var(--ui); color:var(--muted); opacity:1; white-space:nowrap;}
 
